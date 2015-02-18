@@ -1,7 +1,7 @@
 ## [Material design](https://github.com/paraya3636/material_design_jp/wiki/Material-Design)
 - Introduction
 
-## [What is material](https://github.com/paraya3636/material_design_jp/wiki/What-is-material)
+## [What is material](https://github.com/paraya3636/material_design_jp/wiki/Enviroment)
 - Environment
 - Material properties
 - Objects in 3D space
