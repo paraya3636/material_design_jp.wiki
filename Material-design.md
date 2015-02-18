@@ -13,3 +13,58 @@ Welcome to the material_design_jp wiki!
 ### Responsive interaction
 ### Meaningful transitions
 ### Delightful details
+
+## Style
+### Color
+### Icons
+### Imagery
+### Typography
+
+## Layout
+### Principles
+### Metrics & keylines
+### Structure
+
+## Components
+### Bottom sheets
+### Buttons
+### Cards
+### Chips
+### Dialogs
+### Dividers
+### Grids
+### Lists
+### List controls
+### Menus
+### Pickers
+### Progress & activity
+### Sliders
+### Snackbards & toasts
+### Subheaders
+### Switches
+### Tabs
+### Text fields
+### Tooltips
+
+## Patterns
+### Data formats
+### Errors
+### Gestures
+### Loading images
+### Navigation drawer
+### Navigational transitions
+### Scrolling techniques
+### Search
+### Selection
+### Settings
+### Swipe to refresh
+
+## Usability
+### Accessibility
+### Bidirectionality
+
+## Resources
+### Color palettes
+### Layout templates
+### Roboto & Noto fonts
+### Sticker sheets & icons
