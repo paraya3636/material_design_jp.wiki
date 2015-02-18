@@ -6,7 +6,7 @@
 - Material properties
 - Objects in 3D space
 
-## Animation
+## [Animation](https://github.com/paraya3636/material_design_jp/wiki/Animation)
 - Authentic motion
 - Responsive interaction
 - Meaningful transitions
